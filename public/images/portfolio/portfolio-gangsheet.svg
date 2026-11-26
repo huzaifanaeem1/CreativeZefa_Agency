@@ -1,0 +1,35 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="12" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Gang Sheet Roll Outline -->
+  <rect x="180" y="80" width="440" height="420" rx="8" fill="#1D2124" stroke="#B7F34A" stroke-width="2" stroke-dasharray="8 6"/>
+  
+  <!-- Nested Gang Sheet Grid of Artworks -->
+  <g fill="#242A30" stroke="rgba(183, 243, 74, 0.4)" stroke-width="1">
+    <!-- Big Chest Prints -->
+    <rect x="200" y="100" width="195" height="130" rx="4"/>
+    <rect x="405" y="100" width="195" height="130" rx="4"/>
+    
+    <!-- Medium Back & Hood Prints -->
+    <rect x="200" y="240" width="300" height="120" rx="4"/>
+    <rect x="510" y="240" width="90" height="120" rx="4"/>
+    
+    <!-- Pocket, Sleeve & Neck Label Nesting -->
+    <rect x="200" y="370" width="90" height="110" rx="4"/>
+    <rect x="300" y="370" width="95" height="110" rx="4"/>
+    <rect x="405" y="370" width="95" height="110" rx="4"/>
+    <rect x="510" y="370" width="90" height="110" rx="4"/>
+  </g>
+
+  <!-- Cyan/Lime Dimension Guides -->
+  <path d="M165 80 L165 500" stroke="#B7F34A" stroke-width="1.5"/>
+  <text x="155" y="295" text-anchor="end" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">60" LENGTH</text>
+  
+  <path d="M180 520 L620 520" stroke="#B7F34A" stroke-width="1.5"/>
+  <text x="400" y="545" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">22" / 24" ROLL WIDTH • MAXIMUM YIELD</text>
+
+  <!-- Tag Pill -->
+  <rect x="40" y="40" width="220" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="150" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">DTF GANG SHEET NESTING</text>
+</svg>

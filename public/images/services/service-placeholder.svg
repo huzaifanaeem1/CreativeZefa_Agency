@@ -1,0 +1,8 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#182334"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" stroke="#2f496e" stroke-width="2"/>
+  <circle cx="400" cy="220" r="64" fill="#293f5d"/>
+  <path d="M380 200L420 220L380 240V200Z" fill="#d4af37"/>
+  <text x="400" y="340" text-anchor="middle" fill="#cfd9e8" font-family="system-ui, sans-serif" font-size="20" font-weight="600">SERVICE ASSET & PRODUCTION PREVIEW</text>
+  <text x="400" y="370" text-anchor="middle" fill="#7093bc" font-family="system-ui, sans-serif" font-size="14">CreativeZefa Production Standards</text>
+</svg>

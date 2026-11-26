@@ -1,0 +1,59 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="16" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Browser Header Window -->
+  <rect x="80" y="80" width="640" height="440" rx="12" fill="#1D2124" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="80" y="80" width="640" height="44" rx="12" fill="#15181B"/>
+  <circle cx="106" cy="102" r="5" fill="#FF5F56"/>
+  <circle cx="124" cy="102" r="5" fill="#FFBD2E"/>
+  <circle cx="142" cy="102" r="5" fill="#27C93F"/>
+  
+  <rect x="180" y="90" width="380" height="24" rx="6" fill="#111315" stroke="rgba(255,255,255,0.06)"/>
+  <text x="200" y="106" fill="#A5A9AC" font-family="system-ui, sans-serif" font-size="11" font-weight="500">https://rezupro.vercel.app</text>
+  <rect x="520" y="96" width="30" height="12" rx="3" fill="#B7F34A" fill-opacity="0.15"/>
+  <text x="535" y="105" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="8" font-weight="700">LIVE</text>
+
+  <!-- Left: AI Prompt & Control Controls -->
+  <rect x="110" y="150" width="260" height="340" rx="8" fill="#15181B" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="130" y="170" width="120" height="14" rx="3" fill="#FFFFFF"/>
+  <rect x="130" y="195" width="220" height="32" rx="6" fill="#1D2124" stroke="rgba(183,243,74,0.3)"/>
+  <text x="145" y="215" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="10" font-weight="500">✨ AI Generate Summary...</text>
+  
+  <rect x="130" y="240" width="90" height="10" rx="2" fill="#A5A9AC" fill-opacity="0.5"/>
+  <rect x="130" y="258" width="220" height="24" rx="4" fill="#202428"/>
+  <rect x="130" y="292" width="110" height="10" rx="2" fill="#A5A9AC" fill-opacity="0.5"/>
+  <rect x="130" y="310" width="220" height="24" rx="4" fill="#202428"/>
+
+  <rect x="130" y="350" width="220" height="70" rx="6" fill="#181B1E" stroke="rgba(255,255,255,0.04)"/>
+  <rect x="145" y="365" width="70" height="10" rx="2" fill="#B7F34A" fill-opacity="0.6"/>
+  <rect x="145" y="385" width="190" height="6" rx="2" fill="#A5A9AC" fill-opacity="0.3"/>
+  <rect x="145" y="398" width="160" height="6" rx="2" fill="#A5A9AC" fill-opacity="0.3"/>
+
+  <rect x="130" y="440" width="220" height="32" rx="6" fill="#B7F34A"/>
+  <text x="240" y="460" text-anchor="middle" fill="#111315" font-family="system-ui, sans-serif" font-size="11" font-weight="700">EXPORT ATS PDF</text>
+
+  <!-- Right: Live A4 Resume Preview Sheet -->
+  <rect x="395" y="150" width="300" height="340" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 8px 24px rgba(0,0,0,0.4))"/>
+  <rect x="415" y="175" width="130" height="14" rx="3" fill="#111315"/>
+  <rect x="415" y="196" width="180" height="8" rx="2" fill="#6B7280"/>
+  <line x1="415" y1="215" x2="675" y2="215" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <rect x="415" y="230" width="90" height="10" rx="2" fill="#111315"/>
+  <rect x="415" y="248" width="260" height="6" rx="2" fill="#9CA3AF"/>
+  <rect x="415" y="260" width="240" height="6" rx="2" fill="#9CA3AF"/>
+  <rect x="415" y="272" width="220" height="6" rx="2" fill="#9CA3AF"/>
+
+  <rect x="415" y="295" width="110" height="10" rx="2" fill="#111315"/>
+  <rect x="415" y="313" width="140" height="8" rx="2" fill="#374151"/>
+  <rect x="415" y="328" width="260" height="6" rx="2" fill="#9CA3AF"/>
+  <rect x="415" y="340" width="250" height="6" rx="2" fill="#9CA3AF"/>
+
+  <rect x="415" y="365" width="90" height="10" rx="2" fill="#111315"/>
+  <rect x="415" y="385" width="50" height="16" rx="3" fill="#F3F4F6"/>
+  <rect x="472" y="385" width="60" height="16" rx="3" fill="#F3F4F6"/>
+  <rect x="540" y="385" width="55" height="16" rx="3" fill="#F3F4F6"/>
+
+  <rect x="40" y="40" width="270" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="175" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">REPRO • AI RESUME BUILDER</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#182334"/>
+  <rect x="24" y="24" width="752" height="552" rx="12" stroke="#2f496e" stroke-width="2"/>
+  <path d="M280 340L360 260L460 360L540 280L620 360H180L280 340Z" fill="#293f5d"/>
+  <circle cx="320" cy="220" r="40" fill="#4d73a4"/>
+  <text x="400" y="440" text-anchor="middle" fill="#cfd9e8" font-family="system-ui, sans-serif" font-size="22" font-weight="600">CREATIVEZEFA PORTFOLIO WORK</text>
+  <text x="400" y="475" text-anchor="middle" fill="#7093bc" font-family="system-ui, sans-serif" font-size="15">High-Fidelity Project Showcase</text>
+</svg>

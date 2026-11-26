@@ -1,0 +1,8 @@
+<svg width="260" height="60" viewBox="0 0 260 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- CreativeZefa Logo Mark -->
+  <rect x="6" y="10" width="40" height="40" rx="10" fill="#1D2124" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <path d="M17 22H35L21 38H39" stroke="#B7F34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Brand Text -->
+  <text x="56" y="36" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">CREATIVE<tspan fill="#B7F34A">ZEFA</tspan></text>
+</svg>

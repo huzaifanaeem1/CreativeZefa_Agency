@@ -1,0 +1,16 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="12" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Embroidery Hoop -->
+  <circle cx="400" cy="300" r="170" stroke="#2E343A" stroke-width="14"/>
+  <circle cx="400" cy="300" r="160" fill="#16191B"/>
+  
+  <!-- Stitch Pattern Simulation -->
+  <path d="M320 280 L400 200 L480 280 L400 360 Z" stroke="#B7F34A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+  <circle cx="400" cy="280" r="30" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="2 3"/>
+  <text x="400" y="420" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">3D PUFF DIGITIZED FILE</text>
+
+  <rect x="40" y="40" width="180" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="130" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">EMBROIDERY DIGITIZING</text>
+</svg>

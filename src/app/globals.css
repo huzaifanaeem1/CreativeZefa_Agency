@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #111315;
+  --foreground: #FFFFFF;
+  --secondary-bg: #191C1F;
+  --card-bg: #1D2124;
+  --accent: #3C9E61;
+  --secondary-text: #A5A9AC;
+  --border-color: rgba(255, 255, 255, 0.09);
+}
+
+html {
+  background-color: #111315;
+  color: #FFFFFF;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #111315;
+  color: #FFFFFF;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom Accessibility Focus Ring */
+:focus-visible {
+  outline: 2px solid #3C9E61;
+  outline-offset: 3px;
+}
+
+/* Selection Color with CreativeZefa Green */
+::selection {
+  background-color: #3C9E61;
+  color: #FFFFFF;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111315;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #23282C;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2E343A;
+}
+
+/* Performance and smooth rendering optimizations */
+img, svg {
+  content-visibility: auto;
+}
+
+@media (max-width: 768px) {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

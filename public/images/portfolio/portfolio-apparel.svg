@@ -1,0 +1,16 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="12" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Apparel Tee Silhouette -->
+  <path d="M260 200 L320 220 C360 235, 440 235, 480 220 L540 200 L600 280 L540 310 L510 270 V480 H290 V270 L260 310 L200 280 Z" fill="#1D2124" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+  
+  <!-- Cyberpunk Vector Graphic on Tee -->
+  <circle cx="400" cy="340" r="60" stroke="#B7F34A" stroke-width="3" stroke-dasharray="10 5"/>
+  <path d="M370 330 L400 300 L430 330 L400 360 Z" fill="#B7F34A" fill-opacity="0.2" stroke="#B7F34A" stroke-width="2"/>
+  <text x="400" y="380" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="3">NOCTURNAL</text>
+  
+  <!-- Label Tag -->
+  <rect x="40" y="40" width="180" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="130" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">STREETWEAR APPAREL</text>
+</svg>

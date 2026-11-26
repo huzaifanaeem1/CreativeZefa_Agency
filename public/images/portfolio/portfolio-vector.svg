@@ -1,0 +1,21 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="12" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Vector Nodes and Bezier Curve Blueprint -->
+  <path d="M220 380 C 260 200, 540 200, 580 380" stroke="#B7F34A" stroke-width="3" fill="none"/>
+  <!-- Handle Lines -->
+  <line x1="220" y1="380" x2="260" y2="200" stroke="#A5A9AC" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="580" y1="380" x2="540" y2="200" stroke="#A5A9AC" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Nodes -->
+  <circle cx="220" cy="380" r="6" fill="#B7F34A"/>
+  <circle cx="260" cy="200" r="5" fill="#FFFFFF"/>
+  <circle cx="540" cy="200" r="5" fill="#FFFFFF"/>
+  <circle cx="580" cy="380" r="6" fill="#B7F34A"/>
+
+  <text x="400" y="440" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">MATHEMATICAL BEZIER PATHS</text>
+  <text x="400" y="465" text-anchor="middle" fill="#A5A9AC" font-family="system-ui, sans-serif" font-size="11">Clean Nodes • Zero Jagged Lines • CNC &amp; Plotter Ready</text>
+
+  <rect x="40" y="40" width="160" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="120" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">VECTOR ARTWORK</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#191C1F"/>
+  <rect x="16" y="16" width="768" height="568" rx="12" fill="#111315" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  
+  <!-- Film Slate & Timeline Keyframes -->
+  <rect x="220" y="180" width="360" height="220" rx="8" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <circle cx="400" cy="270" r="40" fill="#B7F34A" fill-opacity="0.15" stroke="#B7F34A" stroke-width="2"/>
+  <polygon points="392,255 415,270 392,285" fill="#B7F34A"/>
+  
+  <!-- Waveform timeline -->
+  <line x1="240" y1="360" x2="560" y2="360" stroke="#A5A9AC" stroke-width="1.5"/>
+  <circle cx="340" cy="360" r="4" fill="#B7F34A"/>
+  <circle cx="460" cy="360" r="4" fill="#B7F34A"/>
+
+  <rect x="40" y="40" width="180" height="32" rx="6" fill="#1D2124" stroke="rgba(255,255,255,0.09)"/>
+  <text x="130" y="61" text-anchor="middle" fill="#B7F34A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">ANIMATION &amp; VIDEO</text>
+</svg>
