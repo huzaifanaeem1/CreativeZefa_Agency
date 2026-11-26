@@ -31,7 +31,8 @@ export function constructMetadata({
   // Prevent duplicate title suffixes if already formatted
   let pageTitle: string;
   if (!title) {
-    pageTitle = "CreativeZefa | Design, Vector, Embroidery & Digital Agency";
+    pageTitle =
+      "CreativeZefa | Manual Vector Tracing, Embroidery Digitizing & Web Agency";
   } else if (title.includes(SITE_CONFIG.name)) {
     pageTitle = title;
   } else {
@@ -40,7 +41,17 @@ export function constructMetadata({
 
   const pageDescription =
     description ||
-    "CreativeZefa provides graphic design, vector conversion, embroidery digitizing, DTF artwork, web development, animation and creative digital solutions worldwide.";
+    "CreativeZefa is a global creative & production agency specializing in 100% manual bezier vector tracing, commercial embroidery digitizing (DST/PES), DTF prepress, custom 3D logo design, video editing, and high-speed Next.js web development.";
+  const defaultKeywords = [
+    "CreativeZefa",
+    "manual vector tracing",
+    "raster to vector conversion",
+    "embroidery digitizing DST PES",
+    "DTF printing artwork",
+    "custom 3D logo design",
+    "Next.js web development agency",
+    "video editing and AI cinematics",
+  ];
   const canonicalUrl = getCanonicalUrl(path);
   const ogImage = image || `${SITE_CONFIG.url}/images/og-image.svg`;
 
@@ -48,7 +59,7 @@ export function constructMetadata({
     metadataBase: new URL(SITE_CONFIG.url),
     title: pageTitle,
     description: pageDescription,
-    keywords: keywords && keywords.length > 0 ? keywords : undefined,
+    keywords: keywords && keywords.length > 0 ? keywords : defaultKeywords,
     alternates: {
       canonical: canonicalUrl,
     },
@@ -86,9 +97,9 @@ export function constructMetadata({
       },
     },
     icons: {
-      icon: "/icon.svg",
-      shortcut: "/icon.svg",
-      apple: "/icon.svg",
+      icon: [{ url: "/favicon.ico", sizes: "any" }],
+      shortcut: "/favicon.ico",
+      apple: "/Main-craetivezefa-logo/creativezefa.png",
     },
     verification: {
       google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,

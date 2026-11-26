@@ -4,16 +4,22 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "CreativeZefa",
     short_name: "CreativeZefa",
-    description: "Creative Design, Technical Precision & Digital Innovation",
+    description:
+      "Manual Vector Tracing, Commercial Embroidery Digitizing, Custom 3D Branding & High-Speed Web Development.",
     start_url: "/",
     display: "standalone",
     background_color: "#111315",
-    theme_color: "#111315",
+    theme_color: "#3C9E61",
     icons: [
       {
-        src: "/icon.svg",
+        src: "/favicon.ico",
         sizes: "any",
-        type: "image/svg+xml",
+        type: "image/x-icon",
+      },
+      {
+        src: "/Main-craetivezefa-logo/creativezefa.png",
+        sizes: "512x512",
+        type: "image/png",
       },
     ],
   };

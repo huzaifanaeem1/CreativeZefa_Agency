@@ -31,9 +31,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
-  title: "CreativeZefa | Design, Vector, Embroidery & Digital Agency",
+  title: "CreativeZefa | Manual Vector Tracing, Embroidery Digitizing & Web Agency",
   description:
-    "CreativeZefa provides graphic design, vector conversion, embroidery digitizing, DTF artwork, web development, animation and creative digital solutions worldwide.",
+    "CreativeZefa is a global creative agency trusted across the USA, UK & worldwide for 100% manual bezier vector tracing, commercial embroidery digitizing (DST/PES), DTF prepress, custom 3D logo design, video editing, and high-speed Next.js web development.",
   path: "/",
 });
 
